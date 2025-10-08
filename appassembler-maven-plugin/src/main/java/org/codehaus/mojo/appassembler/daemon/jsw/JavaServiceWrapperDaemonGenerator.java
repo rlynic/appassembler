@@ -81,6 +81,10 @@ public class JavaServiceWrapperDaemonGenerator
             put( "linux-x86-64-exec", "wrapper-linux-x86-64" );
             put( "linux-aarch64-64-lib", "libwrapper-linux-aarch64-64.so" );
             put( "linux-aarch64-64-exec", "wrapper-linux-aarch64-64" );
+            put( "linux-armhf-32-lib", "libwrapper-linux-armhf-32.so" );
+            put( "linux-armhf-32-exec", "wrapper-linux-armhf-32" );
+            put( "linux-sw_64-64-lib", "libwrapper-linux-sw_64-64.so" );
+            put( "linux-sw_64-64-exec", "wrapper-linux-sw_64-64" );
             put( "linux-ppc-64-lib", "libwrapper-linux-ppc-64.so" );
             put( "linux-ppc-64-exec", "wrapper-linux-ppc-64" );
             put( "macosx-ppc-32-lib", "libwrapper-macosx-ppc-32.jnilib" );
